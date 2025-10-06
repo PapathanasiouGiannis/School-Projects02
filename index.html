@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Γενιά του '30 - Ποίηση</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+GR&family=Playfair+Display&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(to right, #f5f7fa, #dbe9e1);
+      font-family: 'Noto Serif GR', serif;
+      color: #2e2e2e;
+      padding: 40px 20px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: #1e4d40;
+      margin-bottom: 10px;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    .subtitle {
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+      color: #555;
+      animation: fadeInDown 1.3s ease-out;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      animation: fadeInUp 1.5s ease-out;
+    }
+
+    .card {
+      background-color: #ffffff;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      color: #2f7a61;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #555;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {
+        opacity: 0;
+        transform: translateY(-20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .subtitle {
+        font-size: 1rem;
+      }
+
+      .card h2 {
+        font-size: 1.3rem;
+      }
+
+      .card p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Γενιά του '30</h1>
+    <p class="subtitle">Μια σπουδαία γενιά ποιητών που ανανέωσε τη νεοελληνική ποίηση</p>
+
+    <div class="card-grid">
+      <div class="card">
+        <h2>Γιώργος Σεφέρης</h2>
+        <p>(1900 - 1971)<br>Νομπελίστας ποιητής, διπλωμάτης, βαθιά επηρεασμένος από τον ελληνισμό και την εξορία.</p>
+      </div>
+      <div class="card">
+        <h2>Γιάννης Ρίτσος</h2>
+        <p>(1909 - 1990)<br>Πολυγραφότατος και πολιτικοποιημένος ποιητής. Έργα του: "Επιτάφιος", "Ρωμιοσύνη".</p>
+      </div>
+      <div class="card">
+        <h2>Νίκος Καββαδίας</h2>
+        <p>(1910 - 1975)<br>Ναυτικός ποιητής, με λυρισμό και εξωτικά μοτίβα. Έγραψε το "Μαραμπού".</p>
+      </div>
+      <div class="card">
+        <h2>Οδυσσέας Ελύτης</h2>
+        <p>(1911 - 1996)<br>Ποιητής του φωτός, της Ελλάδας και του Αιγαίου. Τιμήθηκε με Νόμπελ Λογοτεχνίας το 1979.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
